@@ -10,6 +10,6 @@
 </body>
 <script>
 const params=new URLSearchParams(window.location.search);
-document.getElementById("iteration").innerHTML=`Iteration ω${(params.get("iteration")||0)?"+"+(params.get("iteration")||0)}:""`;
+document.getElementById("iteration").innerHTML=`Iteration ω${((params.get("iteration")||0)==0)?"":("+"+(params.get("iteration")||0))}`;
 </script>
 </html>
